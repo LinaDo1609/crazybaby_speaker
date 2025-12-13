@@ -1,4 +1,7 @@
 module.exports = {
   extends: '@mate-academy/eslint-config',
-  "sourceType": "module"
+  "env": {
+    "browser": true, 
+    "es2020": true   
+  },
 };

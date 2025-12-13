@@ -1,12 +1,10 @@
 'use strict';
 
-import 'intersection-observer';
-
 const languages = document.querySelectorAll('.header__link');
 
 languages.forEach(language => {
-  language.addEventListener('click', (event) => {
-    event.preventDefault();
+  language.addEventListener('click', (e) => {
+    e.preventDefault();
 
     languages.forEach(l => l.classList.remove('header__link--active'));
 
@@ -37,8 +35,8 @@ function updateSlider() {
   currentPage.textContent = currentSlider + 1;
 }
 
-next.addEventListener('click', (event) => {
-  event.preventDefault();
+next.addEventListener('click', (e) => {
+  e.preventDefault();
 
   if (currentSlider < sliders.length - 1) {
     currentSlider++;
@@ -46,8 +44,8 @@ next.addEventListener('click', (event) => {
   }
 });
 
-prev.addEventListener('click', (event) => {
-  event.preventDefault();
+prev.addEventListener('click', (e) => {
+  e.preventDefault();
 
   if (currentSlider > 0) {
     currentSlider--;
@@ -74,13 +72,15 @@ closeAside.addEventListener('click', () => {
 });
 
 menuItem.forEach(item => {
-  item.addEventListener('click', (event) => {
+  item.addEventListener('click', () => {
     page.classList.remove('page--no-scroll');
     aside.classList.remove('aside--open');
   });
 });
 
 const elements = document.querySelectorAll('.animate');
+
+/* eslint-env browser */
 
 const observer = new IntersectionObserver((entries) => {
   entries.forEach(entry => {

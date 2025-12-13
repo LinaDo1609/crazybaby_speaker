@@ -36,14 +36,14 @@ This single-page marketing website is designed for maximum user engagement and p
 
 2.  **Navigate to the Project Directory:**
     Change your current directory to the cloned folder:
-    
+
     ```bash
     cd crazybaby_speaker
     ```
 3.  **Install dependencies:** 
 
     ```bash
-    npm instal
+    npm install
     ```
 4.  **Launch the Page:**
 
